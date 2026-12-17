@@ -5,7 +5,7 @@
 000000308000504000000200400805060040000020070900000080063000007000009000070006001
 
 source:
-http://forum.enjoysudoku.com/question-about-program-operation-t36811.html
-http://forum.enjoysudoku.com/post283829.html#p283829
+https://forum.sudoked.com/question-about-program-operation-t36811.html
+https://forum.sudoked.com/post283829.html#p283829
 by George-NJ3H - Fri Oct 25, 2019 8:27 pm
 

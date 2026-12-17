@@ -1,15 +1,15 @@
 # Gattai (overlapping sudoku) Puzzles
 
-Here are some of the gattai puzzles I generated and posted [here](http://forum.enjoysudoku.com/sudoku-variants-f12.html).
+Here are some of the gattai puzzles I generated and posted [here](https://forum.sudoked.com/sudoku-variants-f12.html).
 
-- [Gattais Galore!](http://forum.enjoysudoku.com/gattais-galore-t34612.html) - Fri Apr 06, 2018 6:48 am
-- [The Fat Ones](http://forum.enjoysudoku.com/post265645.html#p265645) - Thu Apr 19, 2018 4:59 pm
-- [No Corners](http://forum.enjoysudoku.com/post265683.html#p265683) - Sat Apr 21, 2018 10:22 am
-- [12 gattai variants](http://forum.enjoysudoku.com/post266227.html#p266227) - Sun May 13, 2018 7:53 am
-- [WC2018 Kazaguruma Special](http://forum.enjoysudoku.com/wc2018-kazaguruma-special-t34829.html) - Tue Jun 12, 2018 5:00 am
-- [WC2018 Knockout Flowers](http://forum.enjoysudoku.com/wc2018-knockout-flowers-t34870.html) - Sat Jun 30, 2018 7:52 am
-- [5 gattai variants](http://forum.enjoysudoku.com/post268013.html#p268013) - Thu Jul 12, 2018 12:53 pm
-- [gatta-3 (triple, treble) puzzles](http://forum.enjoysudoku.com/gatta-3-triple-treble-puzzles-t36841.html) - Tue Nov 05, 2019 12:04 pm
+- [Gattais Galore!](https://forum.sudoked.com/gattais-galore-t34612.html) - Fri Apr 06, 2018 6:48 am
+- [The Fat Ones](https://forum.sudoked.com/post265645.html#p265645) - Thu Apr 19, 2018 4:59 pm
+- [No Corners](https://forum.sudoked.com/post265683.html#p265683) - Sat Apr 21, 2018 10:22 am
+- [12 gattai variants](https://forum.sudoked.com/post266227.html#p266227) - Sun May 13, 2018 7:53 am
+- [WC2018 Kazaguruma Special](https://forum.sudoked.com/wc2018-kazaguruma-special-t34829.html) - Tue Jun 12, 2018 5:00 am
+- [WC2018 Knockout Flowers](https://forum.sudoked.com/wc2018-knockout-flowers-t34870.html) - Sat Jun 30, 2018 7:52 am
+- [5 gattai variants](https://forum.sudoked.com/post268013.html#p268013) - Thu Jul 12, 2018 12:53 pm
+- [gatta-3 (triple, treble) puzzles](https://forum.sudoked.com/gatta-3-triple-treble-puzzles-t36841.html) - Tue Nov 05, 2019 12:04 pm
 
 There are printable pdf's for some of the gattais generated.
 
